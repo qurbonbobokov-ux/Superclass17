@@ -1,0 +1,14 @@
+/Users/user/Desktop/C# Cource/Day17/Homework/Superlass/bin/Debug/net10.0/Superlass
+/Users/user/Desktop/C# Cource/Day17/Homework/Superlass/bin/Debug/net10.0/Superlass.deps.json
+/Users/user/Desktop/C# Cource/Day17/Homework/Superlass/bin/Debug/net10.0/Superlass.runtimeconfig.json
+/Users/user/Desktop/C# Cource/Day17/Homework/Superlass/bin/Debug/net10.0/Superlass.dll
+/Users/user/Desktop/C# Cource/Day17/Homework/Superlass/bin/Debug/net10.0/Superlass.pdb
+/Users/user/Desktop/C# Cource/Day17/Homework/Superlass/obj/Debug/net10.0/Superlass.GeneratedMSBuildEditorConfig.editorconfig
+/Users/user/Desktop/C# Cource/Day17/Homework/Superlass/obj/Debug/net10.0/Superlass.AssemblyInfoInputs.cache
+/Users/user/Desktop/C# Cource/Day17/Homework/Superlass/obj/Debug/net10.0/Superlass.AssemblyInfo.cs
+/Users/user/Desktop/C# Cource/Day17/Homework/Superlass/obj/Debug/net10.0/Superlass.csproj.CoreCompileInputs.cache
+/Users/user/Desktop/C# Cource/Day17/Homework/Superlass/obj/Debug/net10.0/Superlass.dll
+/Users/user/Desktop/C# Cource/Day17/Homework/Superlass/obj/Debug/net10.0/refint/Superlass.dll
+/Users/user/Desktop/C# Cource/Day17/Homework/Superlass/obj/Debug/net10.0/Superlass.pdb
+/Users/user/Desktop/C# Cource/Day17/Homework/Superlass/obj/Debug/net10.0/Superlass.genruntimeconfig.cache
+/Users/user/Desktop/C# Cource/Day17/Homework/Superlass/obj/Debug/net10.0/ref/Superlass.dll
